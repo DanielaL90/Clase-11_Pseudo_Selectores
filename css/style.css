@@ -288,9 +288,3 @@ nav a:hover {
     }
 }
 
-@media (min-width: 600px) {
-    .card1 {
-        flex-direction: row;
-        flex-wrap: wrap;
-    }
-}
